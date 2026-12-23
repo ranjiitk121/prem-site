@@ -1,425 +1,164 @@
-/* Reset some default styles */
-@import url('https://fonts.cdnfonts.com/css/antiqua-2');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* Base styles */
-body {
-    font-family: 'Book Antiqua', sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background-color: #fff;
-}
-
-a {
-    color: inherit /* to attract the attention here */
-}
-main {
-    min-height: calc(100vh - 70px);
-}
-.container {
-    width: 90%;
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 20px 0;
-}
-
-/* Header styles */
-header {
-    border-bottom: 1px solid #ccc;
-}
-
-header h1 {
-    margin-bottom: 10px;
-}
-
-#logo a {
-    text-decoration: none;
-    color: inherit;
-}
-nav ul {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #333;
-    padding: 5px 0;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-.image {
-    width: 100%;
-    max-width: 100%;
-}
-
-/* Intro section layout */
-section.intro {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-#intro-img {
-    width: 100%;
-    max-width: 280px;
-    height: auto;
-    border-radius: 4px;
-    align-self: center;
-}
-
-.gray-img {
-    -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
-    filter: grayscale(100%);
-}
-
-.wsite-header {
-    background-image: url('./public/images/bitbigger-header.jpg');
-    height: 300px;
-    background-size: 100% 100%;
-    border-radius: 4px;
-}
-
-#banner-wrap {
-    width: 100%;
-}
-
-#banner-img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    display: block;
-    border-radius: 4px;
-}
-
-/* Intro section */
-.intro p {
-    margin-bottom: 15px;
-}
-
-/* Footer styles */
-footer {
-    background-color: #f4f4f4;
-    border-top: 1px solid #ccc;
-    text-align: center;
-    padding: 10px 0;
-    font-size: 0.9em;
-    color: #666;
-    flex-shrink: 0;
-    height: 70px;
-}
-
-/* Published Research page styles */
-
-.research-section {
-    margin-bottom: 40px;
-}
-
-.research-section h2 {
-    font-size: 1.5rem;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 5px;
-}
-
-.publication-list {
-    list-style: none;
-    padding-left: 0;
-}
-
-.publication-list li {
-    margin-bottom: 15px;
-    line-height: 1.5;
-}
-
-/* Other Work in Progress page styles */
-
-.work-section {
-    margin-bottom: 40px;
-}
-
-.work-section h2 {
-    font-size: 1.5rem;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 5px;
-}
-
-.work-section p {
-    margin-bottom: 15px;
-    line-height: 1.6;
-}
-
-/* Teaching Page Specific Styles */
-
-.teaching-section {
-    margin-bottom: 40px;
-}
-
-.teaching-section h2 {
-    font-size: 1.75rem;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 10px;
-}
-
-.teaching-section h3 {
-    font-size: 1.5rem;
-    margin-bottom: 15px;
-    color: #333;
-}
-
-.teaching-section ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.teaching-section ul li {
-    margin-bottom: 10px;
-    line-height: 1.6;
-}
-
-.teaching-section ul ul {
-    list-style: disc;
-    padding-left: 1.5em;
-    margin-top: 6px;
-}
-
-.teaching-section ul ul li {
-    margin-bottom: 4px;
-}
-
-/* Banner styles for the book project page */
-#book-content {
-    padding: 20px;
-}
-
-/* Image Gallery */
-.imageGallery {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    margin-top: 20px;
-}
-
-.galleryImage {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-    border: 1px solid #ddd;
-    padding: 10px;
-}
-
-/* Main content styles for the book project page */
-.book-project-content {
-    padding-top: 30px;
-    padding-bottom: 40px;
-}
-
-.book-details {
-    display: flex;
-    gap: 30px;
-    margin-bottom: 40px;
-    align-items: center;
-    flex-wrap: wrap; /* Allow to wrap on smaller screens */
-}
-
-.book-cover {
-    flex: 0 0 auto; /* Don't grow, don't shrink, base width auto */
-    max-width: 300px; /* Adjust as needed */
-    width: 100%;
-    margin-bottom: 20px; /* Space below on smaller screens */
-}
-
-.book-cover img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: 1px solid #ccc;
-    box-shadow: 2px 2px 5px #ddd;
-}
-
-.book-info {
-    flex: 1 1 auto; /* Grow and shrink, base width auto */
-}
-
-.book-info h3 {
-    font-size: 1.75rem;
-    margin-bottom: 10px;
-}
-
-.book-info p {
-    margin-bottom: 10px;
-    line-height: 1.5;
-}
-
-.book-info .blurb {
-    font-style: italic;
-    color: #555;
-}
-
-.whats-inside {
-    margin-bottom: 40px;
-    border-top: 1px solid #eee;
-    padding-top: 30px;
-}
-
-.whats-inside h2,
-.praise-for h2,
-.order-book h2 {
-    font-size: 1.75rem;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 10px;
-}
-
-.whats-inside p {
-    margin-bottom: 20px;
-    line-height: 1.6;
-}
-
-.praise-for {
-    margin-bottom: 40px;
-    border-top: 1px solid #eee;
-    padding-top: 30px;
-}
-
-.praise-for blockquote {
-    margin: 15px 0;
-    padding: 15px;
-    border-left: 3px solid #fd502e;
-    background-color: #f9f9f9;
-    font-style: italic;
-    line-height: 1.5;
-}
-
-.praise-for blockquote p {
-    margin-bottom: 10px;
-}
-
-.praise-for cite {
-    display: block;
-    text-align: right;
-    font-style: normal;
-    color: #777;
-}
-
-.order-book {
-    margin-bottom: 40px;
-    border-top: 1px solid #eee;
-    padding-top: 30px;
-}
-
-.order-book p {
-    margin-bottom: 15px;
-}
-
-.order-book ul {
-    list-style: none;
-    padding-left: 0;
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.order-book ul li a {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #eee;
-    color: #333;
-    text-decoration: none;
-    border-radius: 5px;
-    border: 1px solid #ddd;
-}
-
-.order-book ul li a:hover {
-    background-color: #ddd;
-}
-
-
-
-/* CV Page Specific Styles */
-.cv-section {
-    margin-top: 40px;
-    margin-bottom: 60px;
-}
-
-.cv-section h2 {
-    font-size: 2rem;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 10px;
-}
-
-.cv-section p {
-    font-size: 1.1rem;
-    line-height: 1.8;
-}
-
-.cv-section a {
-    color: #0066cc;
-    text-decoration: underline;
-}
-
-.cv-section a:hover {
-    color: #004999;
-}
-
-/* AWARDS PAGE */
-
-.awards-section {
-    max-width: 800px;
-    font-family: Georgia, serif;
-    font-size: 1.05em;
-    line-height: 1.6;
-    color: #333;
-}
-
-.awards-section h3 {
-    font-size: 1.5em;
-    text-align: center;
-    color: #222;
-}
-
-.awards-section ul {
-    list-style-type: disc;
-    padding-left: 20px;
-    margin-top: 1rem;
-}
-
-.awards-section li {
-    margin-bottom: 12px;
-}
-
-/* MEDIA QUERIES */
-
-@media (min-width: 750px) {
-    section.intro {
-        flex-direction: row;
-        align-items: flex-start;
-        font-size: 1.1em;
-        line-height: 1.6;
-    }
-
-    #intro-img {
-        width: 260px;
-        flex-shrink: 0;
-        align-self: flex-start;
-        order: 2;
-        margin-left: 30px;
-    }
-
-    #intro-text {
-        order: 1;
-    }
+/* =====================================================================
+   Prem Sagar Menghwar — "Quiet Scholarship"
+   One shared stylesheet. Scoped to html.d1; theme via [data-mode].
+   ===================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img { max-width: 100%; height: auto; display: block; }
+
+.d1 {
+  --paper:#f7f3ea; --ink:#241f1b; --body:#554f47; --rule:#e0d7c6;
+  --oxblood:#7a2230; --gold:#b08a3e; --mono1:#efe6d4; --mono2:#e3d6bd; --cap:#6f685c;
+  --portrait: url("./public/images/prem-portrait.jpg");
+  background:var(--paper); color:var(--body);
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  -webkit-text-size-adjust:100%;
+}
+.d1[data-mode="dark"] {
+  --paper:#1b1713; --ink:#f3ebda; --body:#c6bca8; --rule:#3a332a;
+  --oxblood:#dd8d9a; --gold:#c9a24f; --mono1:#2b241c; --mono2:#211b15; --cap:#a79d89;
+}
+.d1 body { background:var(--paper); color:var(--body); min-height:100vh; }
+.d1 a { color:inherit; text-decoration:none; }
+
+/* Skip link ------------------------------------------------------------ */
+.skip-link {
+  position:absolute; left:-9999px; top:0; z-index:50;
+  background:var(--oxblood); color:var(--paper);
+  font-family:system-ui,sans-serif; font-size:14px;
+  padding:10px 16px; border-radius:0 0 4px 0;
+}
+.skip-link:focus { left:0; }
+
+/* Theme toggle --------------------------------------------------------- */
+.theme-toggle {
+  position:fixed; top:12px; right:12px; z-index:40;
+  font-family:system-ui,sans-serif; font-size:11px; letter-spacing:.12em;
+  text-transform:uppercase; cursor:pointer;
+  color:var(--ink); background:var(--paper);
+  border:1px solid var(--rule); border-radius:999px;
+  padding:7px 14px; line-height:1;
+}
+.theme-toggle:hover { color:var(--oxblood); border-color:var(--oxblood); }
+
+/* Masthead ------------------------------------------------------------- */
+.d1 .masthead { text-align:center; padding:46px 24px 20px; }
+.d1 .masthead .pre { font-size:12px; letter-spacing:.34em; text-transform:uppercase;
+  color:var(--oxblood); margin:0 0 14px; font-family:system-ui,sans-serif; }
+.d1 .masthead h2 { margin:0; font-weight:500; font-size:clamp(34px,5vw,54px);
+  letter-spacing:.01em; color:var(--ink); line-height:1.05; }
+.d1 .masthead h2 a { color:inherit; }
+.d1 .masthead .sub { margin:14px auto 0; max-width:40ch; font-style:italic;
+  font-size:17px; color:var(--body); }
+
+/* Nav ------------------------------------------------------------------ */
+.d1 nav { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin-top:26px; }
+.d1 nav ul { list-style:none; margin:0 auto; padding:14px 18px; max-width:860px;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:8px 26px;
+  font-family:system-ui,sans-serif; }
+.d1 nav a { font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--ink); padding-bottom:2px; display:inline-block; }
+.d1 nav a.on { color:var(--oxblood); border-bottom:2px solid var(--oxblood); }
+.d1 nav a:hover { color:var(--oxblood); }
+
+/* Home: biography ------------------------------------------------------ */
+.d1 .bio { max-width:960px; margin:0 auto; padding:52px 28px 20px;
+  display:grid; grid-template-columns:230px 1fr; gap:48px; align-items:start; }
+.d1 .portrait { position:relative; }
+.d1 .portrait .photo { width:100%; aspect-ratio:3/4; border-radius:3px;
+  background:var(--portrait) center 28%/cover, linear-gradient(160deg,var(--mono1),var(--mono2));
+  filter:grayscale(100%) contrast(1.02); box-shadow:0 2px 0 var(--rule); }
+.d1 .portrait .cap { text-align:center; font-size:12.5px; font-style:italic;
+  color:var(--cap); margin-top:12px; }
+.d1 .portrait::after { content:""; position:absolute; inset:-9px -9px 24px -9px;
+  border:1px solid var(--gold); border-radius:4px; z-index:-1; opacity:.55; }
+.d1 .lead { font-size:19px; line-height:1.7; color:var(--ink); margin:0 0 20px; }
+.d1 .lead .dropcap { float:left; font-size:62px; line-height:.72; padding:6px 10px 0 0;
+  color:var(--oxblood); font-weight:600; }
+.d1 .bio p { font-size:16.5px; line-height:1.78; margin:0 0 18px; }
+.d1 .bio em { color:var(--oxblood); font-style:italic; }
+
+/* Pull quote ----------------------------------------------------------- */
+.d1 .pull { margin:34px auto; max-width:960px; padding:0 28px; }
+.d1 .pull blockquote { margin:0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  padding:26px 0; text-align:center; font-size:22px; font-style:italic; color:var(--ink); }
+.d1 .pull cite { display:block; margin-top:10px; font-style:normal; font-size:12px;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--oxblood); font-family:system-ui,sans-serif; }
+
+/* Footer --------------------------------------------------------------- */
+.d1 footer { text-align:center; padding:30px; font-family:system-ui,sans-serif;
+  font-size:12.5px; color:var(--cap); border-top:1px solid var(--rule); margin-top:20px; }
+
+/* Inner pages ---------------------------------------------------------- */
+.d1 nav a:focus-visible, .d1 .btn:focus-visible, .d1 .more:focus-visible,
+.d1 .links a:focus-visible, .d1 .mail:focus-visible, .d1 .theme-toggle:focus-visible,
+.d1 .masthead h2 a:focus-visible, .d1 .rows a:focus-visible {
+  outline:2px solid var(--oxblood); outline-offset:4px; border-radius:2px; }
+
+.d1[data-page]:not([data-page="home"]) .masthead { padding:30px 24px 4px; }
+.d1[data-page]:not([data-page="home"]) .masthead h2 { font-size:clamp(26px,3.4vw,34px); }
+.d1[data-page]:not([data-page="home"]) .masthead .pre,
+.d1[data-page]:not([data-page="home"]) .masthead .sub { display:none; }
+
+.d1 .inner { max-width:860px; margin:0 auto; padding:48px 28px 36px; }
+.d1 .inner h3 { font-weight:500; font-size:clamp(30px,4vw,42px); line-height:1.1;
+  color:var(--ink); margin:0 0 14px; text-wrap:balance; }
+.d1 .inner .intro { font-size:19px; line-height:1.65; color:var(--ink); max-width:60ch; margin:0 0 40px; }
+.d1 .inner h4 { font-weight:600; font-size:21px; color:var(--oxblood); margin:44px 0 0;
+  padding-bottom:10px; border-bottom:1px solid var(--rule); }
+.d1 .inner p { font-size:16.5px; line-height:1.75; }
+.d1 .inner em { color:var(--oxblood); }
+
+.d1 .rows { list-style:none; margin:0; padding:0; }
+.d1 .rows li { display:grid; grid-template-columns:120px minmax(0,1fr); gap:6px 28px;
+  padding:22px 0; border-bottom:1px solid var(--rule); }
+.d1 .rows .when { font-size:16px; font-style:italic; color:var(--body); line-height:1.5; }
+.d1 .rows b { display:block; font-weight:600; font-size:19px; line-height:1.4; color:var(--ink); }
+.d1 .rows span.by { display:block; font-size:16px; line-height:1.6; margin-top:4px; }
+.d1 .rows span.by em { color:var(--oxblood); font-style:italic; }
+.d1 .rows .note { display:block; font-size:14.5px; line-height:1.55; margin-top:6px; color:var(--body); }
+
+.d1 .links { display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:10px;
+  font-family:system-ui,sans-serif; font-size:13.5px; }
+.d1 .links a, .d1 .more { color:var(--oxblood); border-bottom:1px solid var(--gold); padding-bottom:1px; }
+.d1 .links a:hover, .d1 .more:hover { border-bottom-color:var(--oxblood); }
+
+.d1 .btn { display:inline-block; font-family:system-ui,sans-serif; font-size:14px;
+  color:var(--paper); background:var(--oxblood); padding:13px 22px; border-radius:3px; }
+.d1 .btn:hover { filter:brightness(1.08); }
+.d1[data-mode="dark"] .btn { color:#1b1713; }
+
+/* Book ----------------------------------------------------------------- */
+.d1 .bookrow { display:grid; grid-template-columns:260px minmax(0,1fr); gap:52px; align-items:start; }
+.d1 .cover { aspect-ratio:2/3; background:#7a2230; color:#f7f3ea; border-radius:2px 5px 5px 2px;
+  padding:30px 24px 26px 34px; display:flex; flex-direction:column; justify-content:space-between;
+  position:relative;
+  box-shadow:inset 14px 0 0 #651a26, inset 15px 0 0 #8f3a48, 0 18px 34px rgba(36,31,27,.28); }
+.d1 .cover strong { font-weight:500; font-size:29px; line-height:1.12; }
+.d1 .cover i { display:block; font-size:17px; margin-top:12px; color:#ecd9a6; }
+.d1 .cover small { font-size:15px; line-height:1.5; border-top:1px solid #c9a24f; padding-top:14px; }
+
+/* Trio (research questions) ------------------------------------------- */
+.d1 .trio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; margin-top:20px; }
+.d1 .trio p { margin:0; font-size:16px; line-height:1.65; }
+.d1 .trio b { display:block; color:var(--ink); font-size:18px; font-weight:600; margin-bottom:6px; }
+
+/* CV + contact --------------------------------------------------------- */
+.d1 .cvhead { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:20px; }
+.d1 .cvhead h3 { margin:0; }
+.d1 .mail { display:inline-block; font-size:clamp(19px,3.4vw,30px); color:var(--oxblood);
+  border-bottom:1px solid var(--gold); overflow-wrap:anywhere; margin-bottom:12px; }
+.d1 .mail:hover { border-bottom-color:var(--oxblood); }
+
+@media (max-width:620px) {
+  .d1 .bio { grid-template-columns:1fr; gap:28px; }
+  .d1 .portrait { max-width:220px; margin:0 auto; }
+  .d1 .rows li { grid-template-columns:minmax(0,1fr); }
+  .d1 .bookrow, .d1 .trio { grid-template-columns:minmax(0,1fr); gap:28px; }
+  .d1 .cover { width:220px; margin:0 auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation:none !important; transition:none !important; }
 }
